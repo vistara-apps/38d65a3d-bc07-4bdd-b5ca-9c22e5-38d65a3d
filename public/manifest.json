@@ -1,0 +1,14 @@
+{
+  "name": "38d65a3d Bc07 4bdd B5ca 9c22e5342b82",
+  "description": "38d65a3d Bc07 4bdd B5ca 9c22e5342b82 is a Base Mini App built with Zara.",
+  "image": "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=OG",
+  "external_url": "https://38d65a3d-bc07-4bdd-b5ca-9c22e5342b82.vistara.dev",
+  "properties": {
+    "app": {
+      "name": "38d65a3d Bc07 4bdd B5ca 9c22e5342b82",
+      "description": "38d65a3d Bc07 4bdd B5ca 9c22e5342b82 is a Base Mini App built with Zara.",
+      "url": "https://38d65a3d-bc07-4bdd-b5ca-9c22e5342b82.vistara.dev",
+      "icon": "$NEXT_PUBLIC_URL/logo.png"
+    }
+  }
+}
